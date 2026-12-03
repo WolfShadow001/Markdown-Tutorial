@@ -9,8 +9,11 @@ Markdown is a lightweight plain-text formatting syntax created by [John Gruber][
 >Enquiry for Markdown Tutorial  
 >```
 
+Feel free to follow along the tutorial on [Markdown Live Preview][livePreview]  
+
 [Let's get started!][nextPage]
 
 [johnGruber]: https://en.wikipedia.org/wiki/John_Gruber
 [email]: mailto:markdown.tutorial@wolfshadow001.anonaddy.com
 [nextPage]: header.md
+[livePreview]:https://markdownlivepreview.com/
